@@ -1,0 +1,2 @@
+# snapspend
+SnapSpend privacy-policy
