@@ -36,11 +36,11 @@ SnapSpend ("the app") is an offline-first receipt scanner and expense tracker. Y
 
 ## 7. Contact
 
-- Questions about this policy: **[contact-email@example.com]** ← replace with your contact email
+- Questions about this policy: tommykytsui@gmail.com
 
 ---
 
-# 私人政策 — 照單全收 (SnapSpend)
+# 私隱政策 — 照單全收 (SnapSpend)
 
 **最後更新：** 2026-12-26
 
@@ -78,4 +78,4 @@ SnapSpend ("the app") is an offline-first receipt scanner and expense tracker. Y
 
 ## 7. 聯絡
 
-- 關於呢份政策嘅問題：**[contact-email@example.com]** ← 請換成你嘅聯絡電郵
+- 關於呢份政策嘅問題：tommykytsui@gmail.com
